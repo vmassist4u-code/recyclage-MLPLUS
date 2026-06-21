@@ -5,7 +5,7 @@ from datetime import datetime
 from questions import CATALOGUE_QUESTIONS
 
 # 1. Configuration graphique de la page (Le titre de l'onglet !)
-st.set_page_config(page_title="Recyclage - Certification ML multi-produits", page_icon="🎓", layout="centered")
+st.set_page_config(page_title="Recyclage - ML multi-produits", page_icon="🎓", layout="centered")
 
 # --- FONCTION DE SÉCURITÉ POUR COMMUNIQUER AVEC LA BASE DE DONNÉES ---
 def executer_requete(requete, parametres=(), modification=False):
@@ -72,7 +72,7 @@ if nb_questions_bdd == 0:
 # --- SIGNATURE CRÉATEUR DISCRÈTE (Dans la barre latérale gauche) ---
 st.sidebar.markdown("---")
 st.sidebar.caption("⚙️ **Propriété intellectuelle**")
-st.sidebar.caption("Application conçue et développée par [Ton Prénom / Ton Nom]")
+st.sidebar.caption("Application conçue et développée par [François / Van Moer]")
 st.sidebar.caption("© 2026 - Tous droits réservés")
 
 # --- EN-TÊTE DU SITE ---
